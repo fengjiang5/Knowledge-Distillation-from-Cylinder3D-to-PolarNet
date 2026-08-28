@@ -1,3 +1,5 @@
+
+
 # Knowledge Distillation from 3D to Bird's-Eye-View for LiDAR Semantic Segmentation
 
 - **2023-03** We release our main code for valid our model.
@@ -82,6 +84,7 @@ You can run by
 ```
 CUDA_VISIBLE_DEVICES=0 python test_pretrain_SemanticKITTI_tta.py --data_dir your_data_path --model_save_path path_of_model --test_output_path path_to_save_results --test_batch_size=1
 ```
+The `--data_dir` argument should point to the directory containing the `sequences/` folder.
 We only support `batch=1` when use **TTA** for better results on test set.
 
 Then, you can follow [here](https://github.com/PRBonn/semantic-kitti-api) to valid format of your result.
@@ -108,4 +111,4 @@ If you find our paper or out code is useful, please cite us our paper
   year={2023},
   organization={IEEE}
 }
-``` 
+```
